@@ -1,0 +1,51 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Periodic Table",
+    "content_type": "software",
+    "category_id": 30,
+    "tags": [
+      "education",
+      "chemistry",
+      "science",
+      "periodic table",
+      "elements"
+    ],
+    "external_links": [
+      {
+        "label": "Source code",
+        "url": "https://github.com/KalinVarbanov/mosaico-periodic-table",
+        "platform": "github"
+      }
+    ]
+  },
+  "firmware": "release/periodic-table-1.0.0.irisfw",
+  "website": {
+    "readme": "release/ideas/content.md",
+    "changelog": "CHANGELOG.md",
+    "covers": [
+      "release/images/cover.jpg",
+      "release/images/02_explore.png",
+      "release/images/03_four_pages.png",
+      "release/images/04_colour_modes.png",
+      "release/images/05_stories.png"
+    ]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "en": {
+        "name": "Periodic Table",
+        "description": "All 118 elements, colour-coded. Slide across the table and lift to open an element: an animated atom, eight properties, electron shells and orbitals, and the story of its discovery and uses.",
+        "font": "components/app_ptable/ui/fonts/DejaVuSans.ttf",
+        "icon": "release/images/icon_64.png"
+      },
+      "zh-CN": {
+        "name": "Periodic Table\n元素周期表",
+        "description": "全部118种元素，按类别着色。\n手指滑过周期表，松开即可打开元素：\n动态原子模型、八项属性、\n电子层与轨道，以及它的发现故事\n和日常用途。",
+        "font": "tools/ideas/fonts/SourceHanSansSC-Normal.otf",
+        "icon": "release/images/icon_64.png"
+      }
+    }
+  }
+}
