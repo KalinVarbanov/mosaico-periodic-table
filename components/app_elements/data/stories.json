@@ -1,0 +1,1132 @@
+{
+  "1": {
+    "by": "Henry Cavendish",
+    "name": "Greek hydro + genes: \"water-former\"",
+    "text": "The lightest and most abundant element: about three quarters of all normal matter in the universe. Stars shine by fusing it into helium. Used to make ammonia for fertiliser and as a clean fuel.",
+    "uses": [
+      "Fertiliser",
+      "Fuel cells",
+      "Rockets"
+    ]
+  },
+  "2": {
+    "by": "P. Janssen, N. Lockyer",
+    "name": "Greek helios: “sun”",
+    "text": "Found in the Sun's light during an eclipse 27 years before it was found on Earth. The second most abundant element in the universe. Liquid helium, at −269 °C, cools the magnets of MRI scanners. It never freezes at normal pressure.",
+    "uses": [
+      "MRI magnets",
+      "Balloons",
+      "Leak testing"
+    ]
+  },
+  "3": {
+    "by": "Johan August Arfwedson",
+    "name": "Greek lithos: “stone”",
+    "text": "The lightest metal: soft enough to cut with a knife and light enough to float on oil. It stores energy in the rechargeable batteries of phones and electric cars. Lithium salts are also a long-standing treatment for bipolar disorder.",
+    "uses": [
+      "Batteries",
+      "Medicine",
+      "Ceramics"
+    ]
+  },
+  "4": {
+    "by": "Louis-Nicolas Vauquelin",
+    "name": "From the mineral beryl; once called glucinium for its sweet taste",
+    "text": "Light, very stiff and almost transparent to X-rays. The James Webb Space Telescope's mirrors are gold-coated beryllium. Its dust is toxic, so it is handled with great care.",
+    "uses": [
+      "X-ray windows",
+      "Space mirrors",
+      "Alloys"
+    ]
+  },
+  "5": {
+    "by": "Gay-Lussac & Thénard",
+    "name": "From borax, Arabic buraq",
+    "text": "Boron carbide is one of the hardest materials known, used in body armour. Borosilicate glass survives sudden heat, which is why lab and kitchen glassware uses it. Plants need traces of boron to grow.",
+    "uses": [
+      "Glassware",
+      "Armour",
+      "Detergents"
+    ]
+  },
+  "6": {
+    "by": "Known since antiquity",
+    "name": "Latin carbo: \"charcoal\"",
+    "text": "The backbone of life: it forms more compounds than all other elements together. Diamond, graphite and graphene are all pure carbon, arranged differently. Steel, plastics and fuels depend on it.",
+    "uses": [
+      "Steel",
+      "Plastics",
+      "Diamonds"
+    ]
+  },
+  "7": {
+    "by": "Daniel Rutherford",
+    "name": "Greek nitron + genes: “nitre-former”",
+    "text": "Makes up 78 % of the air you breathe. Every protein and every strand of DNA contains it. Fertiliser made from air by the Haber process feeds about half of humanity. Liquid nitrogen boils at −196 °C.",
+    "uses": [
+      "Fertiliser",
+      "Food packing",
+      "Cryogenics"
+    ]
+  },
+  "8": {
+    "by": "Scheele & Priestley",
+    "name": "Greek oxys + genes: \"acid-former\"",
+    "text": "Makes up 21 % of the air and almost half of the Earth's crust by mass. Nearly all complex life needs it to release energy from food. Liquid oxygen is pale blue and magnetic.",
+    "uses": [
+      "Breathing",
+      "Steelmaking",
+      "Medicine"
+    ]
+  },
+  "9": {
+    "by": "Henri Moissan",
+    "year": 1886,
+    "name": "Latin fluere: “to flow”, after fluorite used as a flux",
+    "text": "The most reactive element of all: it even attacks glass. Several chemists were injured trying to isolate it; Moissan won a Nobel Prize for succeeding. Fluoride protects teeth, and non-stick pans are coated with a fluorine polymer.",
+    "uses": [
+      "Toothpaste",
+      "Non-stick pans",
+      "Refrigerants"
+    ]
+  },
+  "10": {
+    "by": "Ramsay & Travers",
+    "name": "Greek neos: “new”",
+    "text": "In an electric discharge it glows a vivid red-orange, the colour that gave neon signs their name. A noble gas: it forms no known stable compounds. Most of it comes from distilling liquid air.",
+    "uses": [
+      "Neon signs",
+      "Lasers",
+      "Cryogenics"
+    ]
+  },
+  "11": {
+    "by": "Humphry Davy",
+    "name": "From soda; symbol from Latin natrium",
+    "text": "A soft, silvery metal that fizzes and can explode in water, so it is stored under oil. Bound to chlorine it is table salt. Your nerves fire by moving sodium ions, and old street lamps glowed with its yellow light.",
+    "uses": [
+      "Table salt",
+      "Street lamps",
+      "Reactor coolant"
+    ]
+  },
+  "12": {
+    "by": "Humphry Davy",
+    "name": "From Magnesia, a district of Greece",
+    "text": "Burns with a dazzling white light, used in early camera flashes and fireworks. Every chlorophyll molecule has a magnesium atom at its centre, so plants cannot make food without it. Its alloys are light and strong.",
+    "uses": [
+      "Light alloys",
+      "Fireworks",
+      "Supplements"
+    ]
+  },
+  "13": {
+    "by": "Hans Christian Ørsted",
+    "year": 1825,
+    "name": "Latin alumen: “alum”, a salt used since antiquity",
+    "text": "The most abundant metal in the Earth's crust, yet so hard to extract that it was once more precious than gold. Today it is everywhere, from drink cans to aircraft. Recycling it saves about 95 % of the energy.",
+    "uses": [
+      "Cans",
+      "Aircraft",
+      "Foil"
+    ]
+  },
+  "14": {
+    "by": "Jöns Jacob Berzelius",
+    "year": 1824,
+    "name": "Latin silex: “flint”",
+    "text": "The second most abundant element in the Earth's crust, mostly as sand and quartz. Purified silicon is the heart of every microchip and almost every solar panel. It gave Silicon Valley its name.",
+    "uses": [
+      "Microchips",
+      "Solar cells",
+      "Glass"
+    ]
+  },
+  "15": {
+    "by": "Hennig Brand",
+    "name": "Greek phosphoros: “light-bearer”",
+    "text": "Discovered by an alchemist boiling down urine in search of gold. White phosphorus glows in the dark and catches fire in air. Your bones, teeth and DNA all depend on phosphate.",
+    "uses": [
+      "Fertiliser",
+      "Matches",
+      "Food additives"
+    ]
+  },
+  "16": {
+    "by": "",
+    "name": "Latin sulphur; the biblical brimstone",
+    "text": "A bright yellow solid found near volcanoes. Pure sulfur barely smells: the rotten-egg odour comes from its compounds. Sulfuric acid is made in larger amounts than any other chemical, and sulfur turns soft rubber into tyres.",
+    "uses": [
+      "Sulfuric acid",
+      "Tyres",
+      "Fungicides"
+    ]
+  },
+  "17": {
+    "by": "Carl Wilhelm Scheele",
+    "name": "Greek chloros: “pale green”",
+    "text": "A choking yellow-green gas, used as a weapon in the First World War. In tiny amounts it keeps drinking water and swimming pools safe. Half of every grain of table salt is chlorine.",
+    "uses": [
+      "Water treatment",
+      "PVC",
+      "Bleach"
+    ]
+  },
+  "18": {
+    "by": "Rayleigh & Ramsay",
+    "name": "Greek argos: “lazy, inactive”",
+    "text": "Almost 1 % of the air is argon, more than carbon dioxide. Because it reacts with almost nothing, it shields hot metal during welding and fills light bulbs and double-glazed windows.",
+    "uses": [
+      "Welding",
+      "Light bulbs",
+      "Windows"
+    ]
+  },
+  "19": {
+    "by": "Humphry Davy",
+    "name": "From potash; symbol from Latin kalium",
+    "text": "The first metal isolated by electricity. It reacts with water so fast that it bursts into a lilac flame. Every heartbeat and nerve signal depends on potassium ions; bananas are a well-known source.",
+    "uses": [
+      "Fertiliser",
+      "Soap",
+      "Supplements"
+    ]
+  },
+  "20": {
+    "by": "Humphry Davy",
+    "year": 1808,
+    "name": "Latin calx: “lime”",
+    "text": "The most abundant metal in your body, stored mostly in bones and teeth. Limestone, marble and chalk are calcium carbonate, often the shells of ancient sea creatures. Cement and plaster depend on it.",
+    "uses": [
+      "Cement",
+      "Plaster",
+      "Supplements"
+    ]
+  },
+  "21": {
+    "by": "Lars Fredrik Nilson",
+    "name": "Latin Scandia: “Scandinavia”",
+    "text": "Mendeleev predicted it in 1871 as eka-boron, and its properties matched when it was found. A little scandium makes aluminium much stronger, used in bicycle frames and fighter jets.",
+    "uses": [
+      "Alloys",
+      "Stadium lights",
+      "Fuel cells"
+    ]
+  },
+  "22": {
+    "by": "William Gregor",
+    "name": "After the Titans of Greek mythology",
+    "text": "As strong as steel but about 45 % lighter, and it does not corrode in seawater. The body accepts it, so it is used for joint replacements. Titanium dioxide is the white in paint, paper and toothpaste.",
+    "uses": [
+      "Aircraft",
+      "Implants",
+      "White paint"
+    ]
+  },
+  "23": {
+    "by": "Andrés Manuel del Río",
+    "name": "After Vanadís, a name of the Norse goddess Freyja",
+    "text": "Named for the beautiful colours of its compounds. A little vanadium makes very tough steel, used in tools and in Ford's Model T. Huge vanadium flow batteries can store energy from wind and solar farms.",
+    "uses": [
+      "Tool steel",
+      "Batteries",
+      "Catalysts"
+    ]
+  },
+  "24": {
+    "by": "Louis-Nicolas Vauquelin",
+    "name": "Greek chroma: “colour”",
+    "text": "Its compounds come in vivid colours: the red of rubies and the green of emeralds are both chromium. Added to steel it makes stainless steel; plated on top, it gives a mirror-bright finish.",
+    "uses": [
+      "Stainless steel",
+      "Chrome plating",
+      "Pigments"
+    ]
+  },
+  "25": {
+    "by": "Johan Gottlieb Gahn",
+    "name": "Latin magnes: “magnet”, via the ore magnesia nigra",
+    "text": "Steel cannot be made well without it: almost all manganese goes into steel. Potato-sized nodules rich in manganese cover parts of the deep ocean floor. It is also inside common alkaline batteries.",
+    "uses": [
+      "Steel",
+      "Batteries",
+      "Drink cans"
+    ]
+  },
+  "26": {
+    "by": "Known since antiquity",
+    "name": "Anglo-Saxon iren; symbol from Latin ferrum",
+    "text": "The most used metal: over 90 % of all refined metal is iron, mostly as steel. The Earth's core is largely iron and nickel. Haemoglobin uses it to carry oxygen in your blood.",
+    "uses": [
+      "Steel",
+      "Bridges",
+      "Magnets"
+    ]
+  },
+  "27": {
+    "by": "Georg Brandt",
+    "name": "German Kobold: “goblin”, blamed by miners for poisonous ores",
+    "text": "Gives glass and porcelain a deep blue colour, used since ancient Egypt. Cobalt goes into the batteries of phones and electric cars and into strong magnets. Vitamin B12 has a cobalt atom at its core.",
+    "uses": [
+      "Batteries",
+      "Magnets",
+      "Blue pigment"
+    ]
+  },
+  "28": {
+    "by": "Axel Fredrik Cronstedt",
+    "name": "German Kupfernickel: “Old Nick's copper”",
+    "text": "Miners thought its ore was copper bewitched by the devil. One of only three metals magnetic at room temperature. Much of the Earth's core is nickel and iron, and it is in coins and stainless steel.",
+    "uses": [
+      "Stainless steel",
+      "Coins",
+      "Batteries"
+    ]
+  },
+  "29": {
+    "by": "",
+    "name": "Latin cuprum, from Cyprus, the island of copper mines",
+    "text": "One of the first metals people used, about 10,000 years ago. After silver it conducts electricity best, so it carries power in almost every wire. The Statue of Liberty is copper turned green by the weather.",
+    "uses": [
+      "Wiring",
+      "Plumbing",
+      "Coins"
+    ]
+  },
+  "30": {
+    "by": "Andreas Marggraf",
+    "name": "German Zink, perhaps from Zinke: “prong”",
+    "text": "A coat of zinc protects steel from rust, a process called galvanising. Mixed with copper it makes brass. Your immune system and sense of taste need it, and it was smelted in India centuries before Europe.",
+    "uses": [
+      "Galvanising",
+      "Brass",
+      "Batteries"
+    ]
+  },
+  "31": {
+    "by": "Lecoq de Boisbaudran",
+    "name": "Latin Gallia: “France”",
+    "text": "Melts at 29.8 °C, so it turns liquid in your hand. Mendeleev had predicted it as eka-aluminium. Gallium nitride made the first bright blue LEDs, and gallium arsenide is used in fast chips and solar cells.",
+    "uses": [
+      "LEDs",
+      "Chips",
+      "Solar cells"
+    ]
+  },
+  "32": {
+    "by": "Clemens Winkler",
+    "name": "Latin Germania: “Germany”",
+    "text": "Mendeleev's eka-silicon, found 15 years after he predicted it. The first transistor, built in 1947, was made of germanium. Today it is used in fibre-optic cables and in infrared camera lenses.",
+    "uses": [
+      "Fibre optics",
+      "IR lenses",
+      "Electronics"
+    ]
+  },
+  "33": {
+    "by": "",
+    "name": "Greek arsenikon: “yellow orpiment”",
+    "text": "The poison of choice in many historical murders, once called “inheritance powder”. Albertus Magnus is credited with isolating it around 1250. Today gallium arsenide is a fast semiconductor for chips and lasers.",
+    "uses": [
+      "Chips",
+      "Alloys",
+      "Wood (historic)"
+    ]
+  },
+  "34": {
+    "by": "Jöns Jacob Berzelius",
+    "name": "Greek selene: “Moon”",
+    "text": "Its electrical conductivity rises in light, which made the first photocopiers possible. Your body needs a tiny amount; a single Brazil nut can hold a day's supply. It also removes the green tint from glass.",
+    "uses": [
+      "Glass",
+      "Electronics",
+      "Supplements"
+    ]
+  },
+  "35": {
+    "by": "Antoine Balard",
+    "name": "Greek bromos: “stench”",
+    "text": "One of only two elements that are liquid at room temperature: a heavy red-brown liquid giving off choking fumes. The ancient dye Tyrian purple, worn by emperors, is a bromine compound.",
+    "uses": [
+      "Flame retardants",
+      "Medicines",
+      "Pool water"
+    ]
+  },
+  "36": {
+    "by": "Ramsay & Travers",
+    "name": "Greek kryptos: “hidden”",
+    "text": "From 1960 to 1983 the metre was defined by the wavelength of an orange-red line of krypton light. It fills high-performance light bulbs and insulating windows. Superman's kryptonite is fiction.",
+    "uses": [
+      "Lighting",
+      "Lasers",
+      "Windows"
+    ]
+  },
+  "37": {
+    "by": "Bunsen & Kirchhoff",
+    "name": "Latin rubidus: “deep red”, the colour of its spectral lines",
+    "text": "Found with a spectroscope: its bright red lines gave it away. Melts at 39 °C and bursts into flame in air. Rubidium atomic clocks keep time in GPS satellites and mobile phone networks.",
+    "uses": [
+      "Atomic clocks",
+      "Research",
+      "Photocells"
+    ]
+  },
+  "38": {
+    "by": "Adair Crawford",
+    "name": "After Strontian, a village in Scotland",
+    "text": "Strontium salts give fireworks and flares their brilliant red. Strontium aluminate makes glow-in-the-dark paint that shines for hours. Radioactive strontium-90 from nuclear tests once got into milk.",
+    "uses": [
+      "Fireworks",
+      "Glow paint",
+      "Magnets"
+    ]
+  },
+  "39": {
+    "by": "Johan Gadolin",
+    "name": "After Ytterby, a Swedish village that named four elements",
+    "text": "A quarry at Ytterby gave its name to yttrium, terbium, erbium and ytterbium. Yttrium makes red colours in old TV screens, YAG lasers, and one of the first high-temperature superconductors.",
+    "uses": [
+      "Lasers",
+      "LEDs",
+      "Superconductors"
+    ]
+  },
+  "40": {
+    "by": "Martin Heinrich Klaproth",
+    "name": "From zircon, Persian zargun: “gold-coloured”",
+    "text": "Almost transparent to neutrons, so nuclear fuel rods are wrapped in zirconium alloy. Cubic zirconia is a popular diamond substitute. Tiny zircon crystals from Australia are 4.4 billion years old.",
+    "uses": [
+      "Nuclear fuel",
+      "Gemstones",
+      "Ceramics"
+    ]
+  },
+  "41": {
+    "by": "Charles Hatchett",
+    "name": "After Niobe, daughter of Tantalus in Greek myth",
+    "text": "Named as a ‘daughter’ of tantalum because the two are so alike. Niobium-titanium wire becomes superconducting when cold and makes the magnets of MRI scanners and the Large Hadron Collider.",
+    "uses": [
+      "Superconductors",
+      "Jet engines",
+      "Steel"
+    ]
+  },
+  "42": {
+    "by": "Carl Wilhelm Scheele",
+    "name": "Greek molybdos: “lead”, with whose ores it was confused",
+    "text": "Melts at 2,623 °C, so it keeps steel strong at high temperature. Bacteria that turn air into fertiliser in the soil use a molybdenum enzyme. Molybdenum disulfide is a slippery dry lubricant.",
+    "uses": [
+      "Steel",
+      "Catalysts",
+      "Lubricants"
+    ]
+  },
+  "43": {
+    "by": "C. Perrier, E. Segrè",
+    "name": "Greek technetos: “artificial”",
+    "text": "The first element made artificially, in 1937; none of its isotopes is stable. Technetium-99m, which lasts only hours, is used in tens of millions of medical scans every year.",
+    "uses": [
+      "Medical imaging",
+      "Research"
+    ]
+  },
+  "44": {
+    "by": "Karl Ernst Claus",
+    "year": 1844,
+    "name": "Latin Ruthenia: “Russia”",
+    "text": "A hard, rare member of the platinum family, found in the Ural Mountains. A thin ruthenium layer helped hard drives store far more data. It makes electrical contacts wear-resistant and speeds up chemical reactions.",
+    "uses": [
+      "Electronics",
+      "Catalysts",
+      "Hard drives"
+    ]
+  },
+  "45": {
+    "by": "William Hyde Wollaston",
+    "name": "Greek rhodon: “rose”, after its rose-coloured salts",
+    "text": "One of the rarest and most expensive metals on Earth. Most of it goes into car catalytic converters, cleaning exhaust gases. A rhodium plating gives white gold and mirrors a brilliant, lasting shine.",
+    "uses": [
+      "Catalytic conv.",
+      "Plating",
+      "Mirrors"
+    ]
+  },
+  "46": {
+    "by": "William Hyde Wollaston",
+    "name": "After the asteroid Pallas, discovered a year earlier",
+    "text": "Soaks up to 900 times its own volume of hydrogen like a sponge. Most palladium cleans car exhaust in catalytic converters. It is also used in electronics, dental crowns and white gold.",
+    "uses": [
+      "Catalytic conv.",
+      "Electronics",
+      "Dentistry"
+    ]
+  },
+  "47": {
+    "by": "",
+    "name": "Old English seolfor; symbol from Latin argentum",
+    "text": "Conducts heat and electricity better than any other element and reflects the most light. It kills bacteria, so it is used in wound dressings. Solar panels now use more silver than coins do.",
+    "uses": [
+      "Jewellery",
+      "Electronics",
+      "Solar cells"
+    ]
+  },
+  "48": {
+    "by": "Friedrich Stromeyer",
+    "name": "Latin cadmia: “calamine”, a zinc ore",
+    "text": "Discovered as an impurity in zinc. It made the bright yellows and reds of artists' paints and rechargeable NiCd batteries. Cadmium is toxic, so its use is now strictly limited.",
+    "uses": [
+      "Batteries",
+      "Pigments",
+      "Control rods"
+    ]
+  },
+  "49": {
+    "by": "F. Reich, T. Richter",
+    "name": "Latin indicum: “indigo”, the colour of its spectral line",
+    "text": "So soft it can be scratched with a fingernail, and it squeals when bent. Indium tin oxide is a transparent conductor: every touchscreen, including this one, depends on it.",
+    "uses": [
+      "Touchscreens",
+      "Solders",
+      "LEDs"
+    ]
+  },
+  "50": {
+    "by": "",
+    "name": "Old English tin; symbol from Latin stannum",
+    "text": "Mixed with copper it makes bronze, which began the Bronze Age. Tin cans are steel with a thin coat of tin. A bar of tin makes a crackling sound when bent, called the ‘tin cry’.",
+    "uses": [
+      "Solder",
+      "Tin plating",
+      "Bronze"
+    ]
+  },
+  "51": {
+    "by": "",
+    "name": "Perhaps Greek anti + monos: “not alone”; symbol from Latin stibium",
+    "text": "Ancient Egyptians used its black sulfide as kohl eyeliner. Today antimony makes plastics and fabrics flame-resistant and hardens the lead in car batteries.",
+    "uses": [
+      "Flame retardants",
+      "Batteries",
+      "Alloys"
+    ]
+  },
+  "52": {
+    "by": "F.-J. Müller",
+    "name": "Latin tellus: “Earth”",
+    "text": "Rarer in the Earth's crust than gold. Cadmium telluride makes thin-film solar panels. People exposed to even tiny amounts get a strong garlic smell on their breath.",
+    "uses": [
+      "Solar panels",
+      "Thermoelectrics",
+      "Alloys"
+    ]
+  },
+  "53": {
+    "by": "Bernard Courtois",
+    "name": "Greek iodes: “violet”, the colour of its vapour",
+    "text": "Discovered in seaweed ash while making gunpowder for Napoleon's armies. Solid iodine turns straight into violet vapour. Your thyroid needs it, which is why salt is often iodised.",
+    "uses": [
+      "Antiseptics",
+      "Iodised salt",
+      "Medicine"
+    ]
+  },
+  "54": {
+    "by": "Ramsay & Travers",
+    "name": "Greek xenos: “stranger”",
+    "text": "Only about one part in 11 million of the air. It lights bright car headlights and propels spacecraft with ion engines. Although a noble gas, it was the first to be made to form compounds, in 1962.",
+    "uses": [
+      "Headlights",
+      "Ion thrusters",
+      "Anaesthesia"
+    ]
+  },
+  "55": {
+    "by": "Bunsen & Kirchhoff",
+    "name": "Latin caesius: “sky blue”, after its spectral lines",
+    "text": "Melts at 28 °C and explodes on contact with water. The second is defined by the vibration of caesium atoms: 9,192,631,770 cycles. Caesium clocks lose less than a second in millions of years.",
+    "uses": [
+      "Atomic clocks",
+      "Drilling fluids",
+      "Research"
+    ]
+  },
+  "56": {
+    "by": "Humphry Davy",
+    "name": "Greek barys: “heavy”",
+    "text": "A drink of barium sulfate makes the stomach and gut show up on X-rays. Barium salts burn green in fireworks. Heavy barite mud keeps oil wells under control while drilling.",
+    "uses": [
+      "X-ray imaging",
+      "Fireworks",
+      "Drilling"
+    ]
+  },
+  "57": {
+    "by": "Carl Gustaf Mosander",
+    "name": "Greek lanthanein: “to lie hidden”",
+    "text": "Gave its name to the lanthanides, the 15 elements in the first row below the table. Lanthanum glass makes sharp camera lenses, and hybrid car batteries contain several kilograms of it.",
+    "uses": [
+      "Camera lenses",
+      "Batteries",
+      "Catalysts"
+    ]
+  },
+  "58": {
+    "by": "Berzelius & Klaproth",
+    "name": "After the dwarf planet Ceres, discovered two years earlier",
+    "text": "The most abundant rare-earth element, more common than copper. Scrape it and it throws sparks: lighter flints are cerium alloy. Cerium oxide polishes glass for lenses and screens.",
+    "uses": [
+      "Lighter flints",
+      "Glass polish",
+      "Catalysts"
+    ]
+  },
+  "59": {
+    "by": "Carl Auer von Welsbach",
+    "name": "Greek prasios didymos: “green twin”",
+    "text": "Split from ‘didymium’, once thought to be a single element. It colours glass yellow-green and protects the eyes of glassblowers and welders. It also strengthens magnets and aircraft engine alloys.",
+    "uses": [
+      "Magnets",
+      "Welding goggles",
+      "Glass"
+    ]
+  },
+  "60": {
+    "by": "Carl Auer von Welsbach",
+    "name": "Greek neos didymos: “new twin”",
+    "text": "Neodymium-iron-boron magnets are the strongest permanent magnets made. They are in headphones, phone speakers, electric car motors and wind turbines, which can each hold hundreds of kilograms.",
+    "uses": [
+      "Magnets",
+      "Lasers",
+      "Motors"
+    ]
+  },
+  "61": {
+    "by": "Marinsky et al.",
+    "name": "After Prometheus, who stole fire from the gods",
+    "text": "The only radioactive lanthanide, found in the fission products of a nuclear reactor. Almost none exists in nature. It powered small nuclear batteries for pacemakers and space probes.",
+    "uses": [
+      "Nuclear batteries",
+      "Research"
+    ]
+  },
+  "62": {
+    "by": "Lecoq de Boisbaudran",
+    "name": "From samarskite, named after Col. Samarsky",
+    "text": "The first element named, indirectly, after a person. Samarium-cobalt magnets keep their strength at high temperatures, used in guitar pickups and military gear. A samarium drug eases bone cancer pain.",
+    "uses": [
+      "Magnets",
+      "Medicine",
+      "Control rods"
+    ]
+  },
+  "63": {
+    "by": "E.-A. Demarçay",
+    "name": "After the continent of Europe",
+    "text": "Glows red or blue under ultraviolet light. Euro banknotes hide europium markings that shine under UV to prove they are genuine. It also made the red in colour TV screens.",
+    "uses": [
+      "Banknotes",
+      "Phosphors",
+      "LEDs"
+    ]
+  },
+  "64": {
+    "by": "J. C. G. de Marignac",
+    "name": "After Johan Gadolin, through the mineral gadolinite",
+    "text": "Absorbs neutrons better than any other stable element. Injected gadolinium compounds make MRI scans clearer. It is strongly magnetic just below room temperature.",
+    "uses": [
+      "MRI contrast",
+      "Control rods",
+      "Alloys"
+    ]
+  },
+  "65": {
+    "by": "Carl Gustaf Mosander",
+    "name": "After Ytterby, the Swedish village",
+    "text": "Gives a bright green glow in screens and lamps. Terfenol-D, a terbium alloy, changes shape in a magnetic field and drives sonar and actuators. It also keeps magnets strong in electric motors.",
+    "uses": [
+      "Phosphors",
+      "Sonar",
+      "Magnets"
+    ]
+  },
+  "66": {
+    "by": "Lecoq de Boisbaudran",
+    "name": "Greek dysprositos: “hard to get at”",
+    "text": "Its discoverer needed more than 30 attempts to separate it. A little dysprosium keeps neodymium magnets working when hot, essential for electric car motors and wind turbines.",
+    "uses": [
+      "EV motors",
+      "Magnets",
+      "Lasers"
+    ]
+  },
+  "67": {
+    "by": "Per Teodor Cleve",
+    "name": "Latin Holmia: “Stockholm”",
+    "text": "Has the highest magnetic strength of any element, used to focus the fields of the strongest magnets. Holmium lasers break up kidney stones without surgery.",
+    "uses": [
+      "Lasers",
+      "Magnets",
+      "Nuclear"
+    ]
+  },
+  "68": {
+    "by": "Carl Gustaf Mosander",
+    "name": "After Ytterby, the Swedish village",
+    "text": "Erbium-doped fibre amplifiers boost the light signals in the undersea cables that carry the internet. Erbium also tints glass and gemstones pink and is used in skin lasers.",
+    "uses": [
+      "Fibre optics",
+      "Lasers",
+      "Pink glass"
+    ]
+  },
+  "69": {
+    "by": "Per Teodor Cleve",
+    "name": "After Thule, a mythical land in the far north",
+    "text": "The rarest of the stable lanthanides. Irradiated thulium makes portable X-ray sources for field work. Euro banknotes glow blue under UV light partly thanks to thulium.",
+    "uses": [
+      "X-ray sources",
+      "Lasers",
+      "Banknotes"
+    ]
+  },
+  "70": {
+    "by": "J. C. G. de Marignac",
+    "name": "After Ytterby, the Swedish village",
+    "text": "Ytterbium atoms power some of the most precise clocks ever built, which would drift less than a second over the age of the universe. It is also used in fibre lasers.",
+    "uses": [
+      "Atomic clocks",
+      "Lasers",
+      "Steel"
+    ]
+  },
+  "71": {
+    "by": "Georges Urbain",
+    "name": "After Lutetia, the Latin name of Paris",
+    "text": "The last and densest lanthanide. Lutetium crystals detect gamma rays in PET scanners, and lutetium-177 is used in targeted therapy for prostate cancer.",
+    "uses": [
+      "PET scanners",
+      "Cancer therapy",
+      "Catalysts"
+    ]
+  },
+  "72": {
+    "by": "D. Coster, G. de Hevesy",
+    "name": "Latin Hafnia: “Copenhagen”",
+    "text": "Always found hidden in zirconium ores, which is why it was found so late. It soaks up neutrons, so it controls the reactors of nuclear submarines. Hafnium oxide insulates the transistors in modern chips.",
+    "uses": [
+      "Control rods",
+      "Microchips",
+      "Alloys"
+    ]
+  },
+  "73": {
+    "by": "Anders Gustaf Ekeberg",
+    "name": "After Tantalus, punished by the gods in Greek myth",
+    "text": "Almost totally resistant to corrosion, and the body tolerates it well. Tantalum capacitors are tiny and reliable, found in nearly every phone. It is mined mostly from the ore coltan.",
+    "uses": [
+      "Capacitors",
+      "Implants",
+      "Turbine blades"
+    ]
+  },
+  "74": {
+    "by": "J. J. and F. Elhuyar",
+    "name": "Swedish tung sten: “heavy stone”; symbol from wolfram",
+    "text": "Melts at 3,422 °C, the highest of any metal, which made it the glowing filament of light bulbs. Tungsten carbide is nearly as hard as diamond and tips drills and cutting tools.",
+    "uses": [
+      "Drill bits",
+      "Filaments",
+      "Weights"
+    ]
+  },
+  "75": {
+    "by": "Noddack, Tacke, Berg",
+    "name": "Latin Rhenus: “Rhine”",
+    "text": "The last stable element to be discovered, in 1925, and one of the rarest in the crust. It withstands extreme heat, so it goes into the turbine blades of jet engines.",
+    "uses": [
+      "Jet engines",
+      "Catalysts",
+      "Thermocouples"
+    ]
+  },
+  "76": {
+    "by": "Smithson Tennant",
+    "name": "Greek osme: “smell”, after its pungent oxide",
+    "text": "The densest element: a litre of osmium weighs 22.6 kg. Its hard alloys tipped fountain pens and record needles. Its oxide is very toxic and is used to stain cells for microscopes.",
+    "uses": [
+      "Pen tips",
+      "Contacts",
+      "Microscopy"
+    ]
+  },
+  "77": {
+    "by": "Smithson Tennant",
+    "name": "After Iris, goddess of the rainbow, for its colourful salts",
+    "text": "The most corrosion-resistant metal. A thin layer rich in iridium, found worldwide in 66-million-year-old rock, revealed the asteroid impact that ended the dinosaurs.",
+    "uses": [
+      "Spark plugs",
+      "Crucibles",
+      "Pen tips"
+    ]
+  },
+  "78": {
+    "by": "Antonio de Ulloa",
+    "name": "Spanish platina: “little silver”",
+    "text": "Spanish explorers first saw it as a nuisance in silver mines. It cleans car exhaust, makes fine jewellery and fights cancer as cisplatin. The old kilogram standard was platinum-iridium.",
+    "uses": [
+      "Catalytic conv.",
+      "Jewellery",
+      "Medicine"
+    ]
+  },
+  "79": {
+    "by": "Known since antiquity",
+    "name": "Old English geolu: \"yellow\"; symbol from Latin aurum",
+    "text": "So unreactive it is found as nuggets in nature and never tarnishes. One gram can be beaten into a sheet of about one square metre. Used in jewellery, electronics contacts and dentistry.",
+    "uses": [
+      "Jewellery",
+      "Electronics",
+      "Reserves"
+    ]
+  },
+  "80": {
+    "by": "",
+    "name": "After the planet Mercury; symbol from Greek hydrargyros: “water-silver”",
+    "text": "The only metal that is liquid at room temperature. It filled thermometers and barometers for centuries. Its vapour is toxic, and the phrase ‘mad as a hatter’ comes from hat makers poisoned by mercury.",
+    "uses": [
+      "Lamps",
+      "Dental amalgam",
+      "Switches"
+    ]
+  },
+  "81": {
+    "by": "William Crookes",
+    "name": "Greek thallos: “green shoot”, after its bright green spectral line",
+    "text": "Called the ‘poisoner's poison’: its salts are tasteless and act slowly. It was once used in rat poison. Today it is used in infrared optics and, in tiny doses, in heart scans.",
+    "uses": [
+      "IR optics",
+      "Electronics",
+      "Heart scans"
+    ]
+  },
+  "82": {
+    "by": "",
+    "name": "Old English lead; symbol from Latin plumbum, giving ‘plumbing’",
+    "text": "Soft, heavy and easy to shape: the Romans made water pipes from it. Lead blocks X-rays and gamma rays. It is toxic, so it was removed from petrol and paint, but it still fills most car batteries.",
+    "uses": [
+      "Car batteries",
+      "Radiation shields",
+      "Weights"
+    ]
+  },
+  "83": {
+    "by": "Claude François Geoffroy",
+    "name": "Perhaps German weisse Masse: “white mass”",
+    "text": "Forms beautiful rainbow-coloured, staircase-shaped crystals. It is barely radioactive: its half-life is a billion times the age of the universe. Bismuth is used in stomach medicines and lead-free solder.",
+    "uses": [
+      "Medicine",
+      "Cosmetics",
+      "Solder"
+    ]
+  },
+  "84": {
+    "by": "Marie and Pierre Curie",
+    "name": "After Poland, Marie Curie's homeland",
+    "text": "Discovered by the Curies in uranium ore, together with radium. About 250 billion times more radioactive than uranium. Polonium-210 neutralises static electricity in industry.",
+    "uses": [
+      "Static removal",
+      "Research"
+    ]
+  },
+  "85": {
+    "by": "Corson et al.",
+    "name": "Greek astatos: “unstable”",
+    "text": "The rarest naturally occurring element: less than a gram exists in the Earth's crust at any time. No one has ever seen a visible amount. Astatine-211 is studied for targeted cancer therapy.",
+    "uses": [
+      "Cancer research"
+    ]
+  },
+  "86": {
+    "by": "Friedrich Ernst Dorn",
+    "name": "From radium, of which it is the gas ‘emanation’",
+    "text": "A radioactive gas that seeps out of rocks and soil and can collect in basements. It is the second leading cause of lung cancer after smoking, so homes in some areas are tested for it.",
+    "uses": [
+      "Radiotherapy",
+      "Geology"
+    ]
+  },
+  "87": {
+    "by": "Marguerite Perey",
+    "name": "After France, Perey's homeland",
+    "text": "The last element discovered in nature, and one of the rarest: perhaps 30 grams exist in the crust. Its most stable isotope lasts 22 minutes, so a visible lump would vaporise from its own heat.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "88": {
+    "by": "Marie and Pierre Curie",
+    "name": "Latin radius: “ray”",
+    "text": "Glows faintly blue in the dark. Radium paint made glowing watch dials until the ‘Radium Girls’ who painted them fell ill. Radium-223 is used today to treat bone cancer.",
+    "uses": [
+      "Cancer therapy",
+      "Research"
+    ]
+  },
+  "89": {
+    "by": "André-Louis Debierne",
+    "name": "Greek aktis: “ray”",
+    "text": "So radioactive that it glows pale blue in the dark. It gave its name to the actinides. Actinium-225 is a promising source for targeted alpha therapy against cancer.",
+    "uses": [
+      "Cancer therapy",
+      "Neutron sources"
+    ]
+  },
+  "90": {
+    "by": "Jöns Jacob Berzelius",
+    "name": "After Thor, the Norse god of thunder",
+    "text": "About three times as abundant as uranium. Thorium oxide made gas lantern mantles glow brightly. Reactors that breed fuel from thorium are being developed as a future energy source.",
+    "uses": [
+      "Lantern mantles",
+      "Nuclear fuel",
+      "Alloys"
+    ]
+  },
+  "91": {
+    "by": "K. Fajans, O. Göhring",
+    "name": "Greek protos + actinium: “parent of actinium”",
+    "text": "One of the rarest and most expensive natural elements, and highly toxic. Scientists use its decay to date ocean sediments up to about 175,000 years old.",
+    "uses": [
+      "Ocean dating",
+      "Research"
+    ]
+  },
+  "92": {
+    "by": "Martin Heinrich Klaproth",
+    "name": "After the planet Uranus, discovered eight years earlier",
+    "text": "The heaviest element found in quantity in nature. One kilogram of uranium-235 can release as much energy as about 1,500 tonnes of coal. Fuel for nuclear power stations.",
+    "uses": [
+      "Nuclear power",
+      "Dating rocks",
+      "Ship reactors"
+    ]
+  },
+  "93": {
+    "by": "E. McMillan, P. Abelson",
+    "name": "After Neptune, the planet beyond Uranus",
+    "text": "The first element heavier than uranium, made by bombarding uranium with neutrons. Nuclear reactors produce it as a by-product, and it is used to make plutonium-238.",
+    "uses": [
+      "Neutron detectors",
+      "Research"
+    ]
+  },
+  "94": {
+    "by": "Glenn T. Seaborg et al.",
+    "name": "After Pluto, then the planet beyond Neptune",
+    "text": "Fuel for nuclear reactors and weapons. Plutonium-238 is warm from its own decay: it powers Voyager, Curiosity and Perseverance where sunlight is too weak.",
+    "uses": [
+      "Space power",
+      "Nuclear fuel"
+    ]
+  },
+  "95": {
+    "by": "Glenn T. Seaborg et al.",
+    "name": "After the Americas, like europium after Europe",
+    "text": "Most household smoke detectors contain a speck of americium-241, which makes the air inside conduct; smoke interrupts the current and sets off the alarm.",
+    "uses": [
+      "Smoke detectors",
+      "Neutron sources"
+    ]
+  },
+  "96": {
+    "by": "Glenn T. Seaborg et al.",
+    "name": "After Marie and Pierre Curie",
+    "text": "So radioactive it glows dull red in the dark. Curium sources in X-ray spectrometers on Mars rovers analyse the chemistry of rocks.",
+    "uses": [
+      "Mars rovers",
+      "Research"
+    ]
+  },
+  "97": {
+    "by": "Thompson et al.",
+    "name": "After Berkeley, California, where it was made",
+    "text": "Made only a few grams in total. A berkelium target bombarded with calcium created tennessine, element 117.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "98": {
+    "by": "Thompson et al.",
+    "name": "After California, the state and its university",
+    "text": "A powerful neutron source: a microgram releases millions of neutrons every second. It starts nuclear reactors, finds oil and gold layers, and detects explosives. One of the most expensive materials made.",
+    "uses": [
+      "Reactor startup",
+      "Oil logging",
+      "Cancer therapy"
+    ]
+  },
+  "99": {
+    "by": "Albert Ghiorso et al.",
+    "name": "After Albert Einstein",
+    "text": "Found in the debris of the first hydrogen bomb test in 1952 and kept secret until 1955. Only tiny amounts have ever been made.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "100": {
+    "by": "Albert Ghiorso et al.",
+    "name": "After Enrico Fermi, builder of the first nuclear reactor",
+    "text": "Also found in the debris of the 1952 hydrogen bomb test. It is the heaviest element that can be made by neutron capture; anything heavier needs a particle accelerator.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "101": {
+    "by": "Albert Ghiorso et al.",
+    "name": "After Dmitri Mendeleev, creator of the periodic table",
+    "text": "The first element made and identified one atom at a time: just 17 atoms in the first experiment. Named after the man whose table predicted elements before they were found.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "102": {
+    "by": "JINR Dubna",
+    "year": 1966,
+    "name": "After Alfred Nobel, founder of the Nobel Prizes",
+    "text": "Teams in Sweden, the USA and the USSR all claimed it; the dispute lasted decades. Its name came from the Swedish claim, while the credit went to Dubna.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "103": {
+    "by": "Albert Ghiorso et al.",
+    "name": "After Ernest Lawrence, inventor of the cyclotron",
+    "text": "The last of the actinides. Whether lawrencium or lutetium belongs in group 3 under yttrium is still discussed by chemists.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "104": {
+    "by": "Dubna & Berkeley",
+    "name": "After Ernest Rutherford, who discovered the nucleus",
+    "text": "The first ‘superheavy’ element after the actinides. Its name was fought over in the ‘Transfermium Wars’ until 1997.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "105": {
+    "by": "Dubna & Berkeley",
+    "name": "After Dubna, the Russian science town",
+    "text": "Its longest-lived isotope lasts about a day, very long for a superheavy element, which lets chemists study a few atoms at a time.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "106": {
+    "by": "LBNL Berkeley",
+    "name": "After Glenn T. Seaborg",
+    "text": "The first element named after a living person. Seaborg co-discovered ten elements and reshaped the periodic table by moving the actinides below it.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "107": {
+    "by": "GSI Darmstadt",
+    "year": 1981,
+    "name": "After Niels Bohr, pioneer of atomic structure",
+    "text": "Chemistry with just six atoms showed it behaves like rhenium, right where the table places it.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "108": {
+    "by": "GSI Darmstadt",
+    "name": "Latin Hassia: the German state of Hesse",
+    "text": "Forms a volatile oxide like osmium, measured with only a handful of atoms, which confirmed its place in group 8.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "109": {
+    "by": "GSI Darmstadt",
+    "name": "After Lise Meitner, who explained nuclear fission",
+    "text": "Named to honour Meitner, who was left out of the 1944 Nobel Prize for the discovery of fission. Only a few atoms have ever been made.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "110": {
+    "by": "GSI Darmstadt",
+    "name": "After Darmstadt, the German city of its discovery",
+    "text": "Made by fusing nickel and lead nuclei. Its atoms last seconds at most, too short to study their chemistry so far.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "111": {
+    "by": "GSI Darmstadt",
+    "name": "After Wilhelm Röntgen, discoverer of X-rays",
+    "text": "Sits below gold, so it is predicted to be a noble metal. Only a few dozen atoms have been made.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "112": {
+    "by": "GSI Darmstadt",
+    "name": "After Nicolaus Copernicus, who put the Sun at the centre",
+    "text": "Strong relativistic effects make its electrons behave unusually. It may be a volatile metal, possibly even a liquid at room temperature.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "113": {
+    "by": "RIKEN, Japan",
+    "name": "Japanese Nihon: “Japan”",
+    "text": "The first element discovered in Asia. The RIKEN team ran experiments for nine years to see just three atoms.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "114": {
+    "by": "JINR Dubna, LLNL",
+    "name": "After the Flerov Laboratory, named for Georgy Flerov",
+    "text": "Lies close to the predicted ‘island of stability’, where superheavy nuclei might live longer. It may be a volatile metal.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "115": {
+    "by": "JINR Dubna, LLNL, ORNL",
+    "name": "After the Moscow region, home of Dubna",
+    "text": "Made by firing calcium-48 nuclei at americium. Its atoms decay in a fraction of a second.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "116": {
+    "by": "JINR Dubna, LLNL",
+    "name": "After Lawrence Livermore National Laboratory",
+    "text": "Created by fusing calcium and curium. Its few atoms decay within milliseconds into flerovium.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "117": {
+    "by": "JINR & ORNL",
+    "name": "After Tennessee, home of Oak Ridge and Vanderbilt",
+    "text": "The second-heaviest element known. Its berkelium target took 250 days to make in a reactor in Oak Ridge.",
+    "uses": [
+      "Research only"
+    ]
+  },
+  "118": {
+    "by": "JINR Dubna and LLNL",
+    "name": "After physicist Yuri Oganessian",
+    "text": "The heaviest element known. Only a handful of atoms have ever been made, each lasting under a millisecond. Theory predicts it may be a solid semiconductor, unlike the other noble gases.",
+    "uses": [
+      "Research only"
+    ]
+  }
+}
