@@ -32,3 +32,11 @@ First upload (needs `python mosaico.py account login` first):
 ```powershell
 python mosaico.py project upload projects/periodic_table/build/ideas/periodic-table-<version>-ideas.zip --create --yes --json
 ```
+
+## Status
+
+- 1.0.0: uploaded with `--create` on 2026-12-08 as draft `public_id`
+  **DciY8zYWNYry** (package SHA-256 `f4a6f331…c9a3`). Fixes before submission:
+  rebuild the ZIP and upload with `--update DciY8zYWNYry`. The server ignores
+  `external_links`: the GitHub link was added in the web Edit form, then the
+  draft was submitted for review on 2026-12-08.
